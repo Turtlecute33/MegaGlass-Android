@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **MegaGlass moved.** The Android app is now in
+> [Turtlecute33/MegaGlass](https://github.com/Turtlecute33/MegaGlass/tree/main/android), with the
+> macOS and Windows apps. New releases are there. This repo is archived; its old releases stay here.
+
 <div align="center">
 
 <img src="docs/logo.svg" width="96" alt="MegaGlass logo">
